@@ -10,3 +10,12 @@ Welcome to the Capstone wiki!
 
 ## [Backend Routes](https://github.com/D3vila/Capstone/wiki/Backend-Routes)
 * API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+
+## [Frontend Routes](https://github.com/D3vila/Capstone/wiki/Frontend-Routes) 
+* Routes that return an HTML page that the user can interact with
+
+## [Design Documentation](https://github.com/D3vila/Capstone/wiki/Design-Documentation)
+* Wireframes and mock ups
+
+##  [User Stories](https://github.com/D3vila/Capstone/wiki/User-Stories)
+* List of user stories for each feature and their respective acceptance criteria
