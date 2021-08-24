@@ -17,7 +17,7 @@
 # `POST /reservation/:id`
 # `PUT /reservation/:id`
 # `DELETE /reservation/:id`
-* post new reservation, edit or delete review on individual location page
+* post new reservation, edit or delete review on profile page
 
 # `GET /user/:id`
 * query for user info and associated reviews/reservations
