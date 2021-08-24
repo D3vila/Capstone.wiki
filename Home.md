@@ -7,3 +7,6 @@ Welcome to the Capstone wiki!
 
 ## [Data Schema](https://github.com/D3vila/Capstone/wiki/Database-Schema) 
 * Schema of the PostgresQL database
+
+## [Backend Routes](https://github.com/D3vila/Capstone/wiki/Backend-Routes)
+* API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
