@@ -1,17 +1,20 @@
 ## `/login`
-* Page displays a log in form
+* Page displays a log in form.
 
 ## `/signup`
-* Page displays a signup form
+* Page displays a signup form.
 
 ## `/`
-* This page displays the home page with featured locations as well as a navigation bar with login/signup or logout/profile buttons and locations to redirect to /location page
+* This page displays the home page with featured locations as well as a navigation bar with login/signup or logout/profile buttons and locations to redirect to `/locations` page.
 
-## `/location`
-* this page displays all the locations 
+## `/locations`
+* this page displays all the locations.
 
-## `/location/:id`
+## `/locations/:id`
 * this page displays the individual location details, pictures, and review with the option to reserve the location.
 
 ## `/user/:id`
-* displays the user's profile with their information, reservations, etc
+* displays the user's profile with their information, reservations, etc.
+
+## `/edit-reservation/:id`
+* displays a edit form for reservation.
